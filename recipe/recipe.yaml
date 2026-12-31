@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ormar
-  version: "0.32.1"
+  version: "0.33.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ormar-${{ version }}.tar.gz
-  sha256: 7a63ce8dde0e48119c46ff62c9e943cde21719cc86fcd03250a4bdb5f2b12d1a
+  sha256: 0934e7cadf501cc0ce335e55c8840653aedd2a33e65cf1bdf72a3c7189e8380b
 
 build:
   number: 0
